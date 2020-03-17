@@ -1,6 +1,7 @@
 Instagram
 [НТУ "Дніпровська політехніка"](https://www.instagram.com/dniprotech/)
 [Рада Студентів-Students Power](https://www.instagram.com/students.ntudp/)
+[Podslushano NTU](https://www.instagram.com/podslushano_ntu/)
 [Студентська рада Електротехнічного Факультету](https://www.instagram.com/etf.ntu.dp/)
 [Механіко-машинобудівний факультет](https://www.instagram.com/mmf.dp/)
 [Сторінка ради студентів ФЕФ](https://www.instagram.com/fef.ntudp/)
@@ -10,4 +11,9 @@ Instagram
 [Інститут гуманітарних та соціальних наук](https://www.instagram.com/ihss_in_dniprotech/)
 [Факультет Інформаційних Технологій ](https://www.instagram.com/fit.ntudp/)
 [Факультет Менеджменту ](https://www.instagram.com/fm.tudp/)
+[International Academic Mobility & International Projects Offices](https://www.instagram.com/dniprotech_international/)
+[Туристичний Клуб](https://www.instagram.com/_gtk_nmu_/)
+[Департамент працевлаштування ](https://www.instagram.com/workntudp/)
+["Французький простір" у Дніпрі](https://www.instagram.com/frenchspacentudp/)
+[Турецький Центр](https://www.instagram.com/ukraine.turkey/)
 
