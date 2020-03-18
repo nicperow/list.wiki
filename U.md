@@ -1,1 +1,1 @@
-[Общий чат университета](http://t.me/joinchat/FH6zjU02PfccYxfqM3rd2w)
+[Политехника](http://t.me/joinchat/FH6zjU02PfccYxfqM3rd2w)
