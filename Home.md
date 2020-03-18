@@ -1,6 +1,6 @@
 Общежития:
 [Чат 1-го общежития](https://t.me/kopeyka_1)
-[Чат 2-го общежития](t.me/NguDormTwo)
+[Чат 2-го общежития](https://t.me/NguDormTwo)
 [Чат 3-го общежития](http://t.me/joinchat/EPIVgxB6OaOgsnjv7k3UBw)
 [Чат 4-го общежития ](https://t.me/ebanayasharaga4) + [ещё один](https://t.me/obshchagantu)
 
