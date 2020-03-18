@@ -1,1 +1,0 @@
-[Политехника](http://t.me/joinchat/FH6zjU02PfccYxfqM3rd2w)
