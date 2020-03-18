@@ -1,7 +1,17 @@
-Instagram
+Общежития:
+[Чат 1-го общежития](https://t.me/kopeyka_1)
+[Чат 2-го общежития](t.me/NguDormTwo)
+[Чат 3-го общежития](http://t.me/joinchat/EPIVgxB6OaOgsnjv7k3UBw)
+[Чат 4-го общежития ](https://t.me/ebanayasharaga4) + [ещё один](https://t.me/obshchagantu)
+
+Инстаграмы общежитий с возможностью задать анонимные вопросы в F3:
+[3-е общежитие](https://www.instagram.com/ntu3hostel/)
+[4-е общежитие](https://www.instagram.com/obshchaga.ntu/)
+[5-е общежитие](https://www.instagram.com/5obshchaga.ntu/)
+
+Instagram (официальные ресурсы):
 [НТУ "Дніпровська політехніка"](https://www.instagram.com/dniprotech/)
 [Рада Студентів-Students Power](https://www.instagram.com/students.ntudp/)
-[Podslushano NTU](https://www.instagram.com/podslushano_ntu/)
 [Студентська рада Електротехнічного Факультету](https://www.instagram.com/etf.ntu.dp/)
 [Механіко-машинобудівний факультет](https://www.instagram.com/mmf.dp/)
 [Сторінка ради студентів ФЕФ](https://www.instagram.com/fef.ntudp/)
@@ -16,4 +26,5 @@ Instagram
 [Департамент працевлаштування ](https://www.instagram.com/workntudp/)
 ["Французький простір" у Дніпрі](https://www.instagram.com/frenchspacentudp/)
 [Турецький Центр](https://www.instagram.com/ukraine.turkey/)
-
+[UALC communication](https://www.instagram.com/ualc_communication/)
+[Департамент працевлаштування ](https://www.instagram.com/workntudp/)
