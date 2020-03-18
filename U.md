@@ -1,1 +1,1 @@
-[Podslushano NTU](https://www.instagram.com/podslushano_ntu/)
+[Общий чат университета](http://t.me/joinchat/FH6zjU02PfccYxfqM3rd2w)
